@@ -1,0 +1,30 @@
+.app-shell {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 64px;
+  background: #e0e4e9;
+  color: rgb(20, 18, 18);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.body {
+  flex: 1;
+  display: flex;
+}
+
+.sidebar {
+  width: 240px;
+  background: #f1f3f4;
+}
+
+.content {
+  flex: 1;
+  background: #fff;
+  padding: 16px;
+}

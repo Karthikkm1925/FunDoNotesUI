@@ -1,0 +1,43 @@
+ <div class="auth-container">
+  <div class="auth-card">
+    <h1 class="title">Create your account</h1>
+    <p class="subtitle">to continue to FunDoo Notes</p>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+      <input
+        type="text"
+        placeholder="First name"
+        formControlName="firstName"
+      />
+
+      <input
+        type="text"
+        placeholder="Last name"
+        formControlName="lastName"
+      />
+
+      <input
+        type="email"
+        placeholder="Email"
+        formControlName="email"
+      />
+
+      <input
+        type="password"
+        placeholder="Password"
+        formControlName="password"
+      />
+
+      <button type="submit" [disabled]="form.invalid || loading">
+        {{ loading ? 'Creating account...' : 'Register' }}
+      </button>
+
+    </form>
+
+    <div class="footer">
+      Already have an account?
+      <a routerLink="/auth/login">Sign in</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,27 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h1 class="title">Sign in</h1>
+    <p class="subtitle">Use your Fundo account</p>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <input
+        type="email"
+        placeholder="Email"
+        formControlName="email"
+      />
+
+      <input
+        type="password"
+        placeholder="Password"
+        formControlName="password"
+      />
+
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="footer">
+      <span>Don't have an account?</span>
+      <a routerLink="/auth/register">Create account</a>
+    </div>
+  </div>
+</div>
